@@ -63,7 +63,8 @@ subgraph VERCEL[Vercel]
 end
 
 subgraph AWS[AWS]
-    python(ECS\nPython)
+    batch(Lambda\nPython)
+    fastAPI(Lambda, API Gateway\nFastAPI)
 end
 
 subgraph ATLAS[atlas]
@@ -76,9 +77,9 @@ end
 
 %% relations
 next<-->mongo
-next-->python
-python-->mongo
-python<-->youtube
+next<-->fastAPI
+batch-->mongo
+batch<-->youtube
 ```
 
 # 処理フロー
