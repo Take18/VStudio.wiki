@@ -189,7 +189,7 @@ erDiagram
     int author_id FK
     int plays "再生数"
     int goods "高評価数"
-    string url "原曲URL"
+    string videoId "ビデオID"
     text description "概要"
     date uploaded_at "投稿日"
   }
@@ -200,7 +200,7 @@ erDiagram
     int song_id FK
     int plays "再生数"
     int goods "高評価数"
-    string url "動画URL"
+    string videoId "ビデオID"
     text description "概要"
     date uploaded_at "投稿日"
   }
@@ -304,7 +304,7 @@ erDiagram
         "goods": {
             "bsonType": "number"
         },
-        "url": {
+        "videoId": {
             "bsonType": "string"
         },
         "description": {
@@ -357,7 +357,7 @@ erDiagram
         "goods": {
             "bsonType": "number"
         },
-        "url": {
+        "videoId": {
             "bsonType": "string"
         },
         "description": {
